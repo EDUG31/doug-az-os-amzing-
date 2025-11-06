@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>DOUG az Operating System Simulation</title>
+    <style>
+      body {
+        margin: 0;
+        height: 100vh;
+        background-image: url("https://plus.unsplash.com/premium_photo-1681400745727-c69f8e47f524?ixlib=rb-4.1.0&auto=format&fit=crop&w=3000&q=80");
+        background-size: cover;
+        background-repeat: no-repeat;
+        font-family: Arial, sans-serif;
+        color: white;
+        text-shadow: 1px 1px 2px black;
+      }
+
+      /* macOS-style emoji button */
+      .emoji-button {
+        font-size: 28px;
+        width: 60px;
+        height: 60px;
+        border-radius: 15px;
+        border: 1px solid #aaa;
+        background: linear-gradient(to bottom, #f0f0f0, #dcdcdc);
+        box-shadow: 0 3px 6px rgba(0,0,0,0.25);
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.2s ease;
+        margin: 10px;
+      }
+
+      .emoji-button:hover {
+        transform: scale(1.15);
+        background: linear-gradient(to bottom, #e0e0e0, #c8c8c8);
+        box-shadow: 0 5px 12px rgba(0,0,0,0.3);
+      }
+
+      .emoji-button:active {
+        background: linear-gradient(to bottom, #d0d0d0, #b8b8b8);
+        box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+      }
+
+      a.emoji-button-link {
+        text-decoration: none;
+      }
+
+      #time {
+        margin-top: 20px;
+        font-size: 20px;
+        text-shadow: 2px 2px 4px black;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Emoji button linking to Santa Tracker -->
+    <a href="https://edug31.github.io/santa-tracker-2/" target="_blank" class="emoji-button-link">
+      <button class="emoji-button">🛷</button><br>
+    </a>
+
+    <!-- Emoji button linking to Calculator -->
+    <a href="https://edug31.github.io/calculator/" target="_blank" class="emoji-button-link">
+      <button class="emoji-button">🧮</button><br>
+    </a>
+
+   <a href="https://edug31.github.io/santa-ai/">
+      <button class="emoji-button">🔎</button><br>
+    </a>
+
+    <div id="time"></div>
+
+
+</body>
+    <script>
+      // Prompt for username and password
+      let username = window.prompt("Enter username or create one:");
+      console.log("Username:", username);
+
+      let password = window.prompt("Enter password or create one:");
+      console.log("Password:", password);
+
+      let rate = window.prompt("Rate DOUG az login screens");
+      console.log(rate);
+
+      // Optional: live clock
+      function updateTime() {
+        const now = new Date();
+        document.getElementById("time").innerText = now.toLocaleTimeString();
+      }
+      setInterval(updateTime, 1000);
+      updateTime();
+    </script>
+</html>
